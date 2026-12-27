@@ -25,13 +25,12 @@ python checker.py policy.txt answer.txt # check your own files
 
 ## Where it gets it wrong
 
-- **Different wording:** "a month" does not match "30 days".
-- **Same words, different meaning:** "A refund is required for every receipt"
-  is wrongly SUPPORTED. This is the most serious weakness.
-- **Units and roles of numbers:** it checks that 30 appears, not what it refers to.
-- **Facts across sentences:** a claim combining two policy sentences may be PARTIAL.
-- **Negation:** "not allowed" and "prohibited" are not recognised as equal.
-- **Dropped conditions:** it does not flag conditions the answer left out.
+- Different wording: "First week" may not match "7 days".
+- Same words, different meaning: It may accept a sentence that reverses the actual policy.
+- Numbers and units: It checks whether 7 appears, not what it refers to.
+- Facts across sentences: Combined policy details may be marked PARTIAL.
+- Negation: "Prohibited" and "cannot" may not be recognised as equivalent.
+- Dropped conditions: It may miss missing requirements, such as a valid membership ID.
 
 It suits short, plain English policies. It is a first filter, not a final judge.
 
