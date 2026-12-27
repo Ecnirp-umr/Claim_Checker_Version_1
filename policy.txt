@@ -1,0 +1,4 @@
+Gym memberships can be cancel within 7 days of purchase.
+A valid membership ID is required for every cancellation request.
+Discounted memberships cannot be transferred to another person.
+Standard gym access is available from 6 AM to 10 PM.
